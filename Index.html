@@ -1,0 +1,19 @@
+<html>
+    <head>
+        <title id="demo1">DOM!!!</title>
+        <script>
+            var text = document.getElementById("demo1").innerHTML;
+            alert("The first heading is " + text);
+        </script>
+    </head>
+    <body>
+        <h1 id="demo2">DOM</h1>
+    <button onclick="myfunction()">Click Me!</button>
+    <script>
+    var text1 = document.getElementById("demo2").innerHTML;
+    function myfunction() {
+    document.getElementById("demo2").innerHTML = text1 + " stand for Document, Object, Model";
+}
+    </script>
+    </body>
+</html>
